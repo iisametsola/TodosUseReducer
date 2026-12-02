@@ -26,7 +26,8 @@ export default function Row({ item, onPress }: TodoRowProps) {
 
 const styles = StyleSheet.create({
     todoRow: {
-        padding: 4,
+        padding: 12,
+        paddingHorizontal: 10,
         marginBottom: 10,
     },
     todoText: {
